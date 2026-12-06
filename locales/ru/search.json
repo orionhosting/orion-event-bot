@@ -1,0 +1,9 @@
+{
+  "SearchName": "поиск",
+  "SearchTitle": "# 🔍 Поиск",
+  "SearchDescription": "Искать в снегу",
+  "SearchFoundSnowflakes": "Вы нашли в снегу {{.Snowflakes}} снежинок!",
+  "SearchInventoryFull": "Ваш инвентарь заполнен, поэтому вы получили 25 снежинок.",
+  "SearchFoundItem": "Вы нашли в снегу предмет: {{.Item}}!",
+  "SearchNoEnergy": "У вас недостаточно энергии для поиска."
+}

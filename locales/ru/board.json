@@ -1,0 +1,15 @@
+{
+  "BoardName": "доска",
+  "BoardDescription": "Показать текущую игровую доску",
+  "BoardTitle": "# ⛷️ Зимний азарт - Текущая игровая доска",
+  "BoardLodge": "🏡 Горное убежище: {{.LodgeTotal}} / {{.LodgeGoal}} ({{.Percent}}%)",
+  "BoardActivePlayers": "🎿 Активные лыжники: {{.Count}}",
+  "BoardYourPos": "📍 Ваша позиция: клетка {{.Position}} / {{.TotalCases}}",
+  "BoardNotStarted": "📍 Ваша позиция: Вы ещё не выходили на лыжную трассу.",
+  "BoardLeaderboardTitle": "🏆 Топ-3 лыжников:",
+  "BoardLeaderboardEmpty": "_На трассе пока нет игроков._",
+  "BoardLeaderboardEntry": "{{.Medal}} <@{{.UserID}}> - клетка {{.Position}}",
+  "BoardRenderError": "❌ Не удалось создать изображение игровой доски.",
+  "ImageLodgeLabel": "Прогресс строительства горного убежища",
+  "ImageStartLabel": "СТАРТ"
+}

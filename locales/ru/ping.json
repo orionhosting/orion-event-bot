@@ -1,0 +1,5 @@
+{
+  "PingName": "пинг",
+  "PingDescription": "Отвечает понгом",
+  "PingStats": "🤖 Бот: {{.BotPing}}мс\n🌐 WS: {{.WSPing}}мс\n🗄️ БД: {{.DBPing}}мс"
+}

@@ -1,0 +1,8 @@
+{
+  "UserName": "пользователь",
+  "UserTitle": "# 👤 Пользователь",
+  "UserDescription": "Получить данные игрока о событии",
+  "UserNotParticipating": "<@{{.User}}> не участвует в событии.",
+  "MeStats": ":snowflake: {{.Snowflakes}} снежинок\n:zap: Осталось энергии: {{.Energy}}\n:clock1: Энергия восстановится {{.EnergyReset}}\n:map: Клетка {{.Position}}/50\n:backpack: Инвентарь: {{.Inventory}}",
+  "MeInventoryEmpty": "Пусто"
+}
