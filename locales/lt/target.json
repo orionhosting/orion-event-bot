@@ -8,7 +8,7 @@
   "TargetHelmet": "🛡️ <@{{.Target}}> apsaugojo visą veidą dengiantis šalmas!",
   "TargetTooFarBehind": "Negali pasirinkti žaidėjo, kuris yra daugiau nei 2 pozicijomis už tavęs.",
   "TargetSnowballSuccess": "❄️ Metei sniego gniūžtę į <@{{.Target}}>! Jis buvo nustumtas 2 langeliais atgal.",
-  "TargetPickpocketSuccess": "💰 Iš <@{{.Target}}> pavogei **{{.Stolen}} snaigių**!",
+  "TargetPickpocketSuccess": "💰 Iš <@{{.Target}}> pavogei {{.Stolen}} snaigę(-ių)!",
   "TargetPickpocketFail": "🕵️ Bandei apvogti <@{{.Target}}>, tačiau tau nepavyko!",
   "TargetNotEnoughSnowflakes": "<@{{.Target}}> neturi pakankamai snaigių, kad galėtum jį apvogti (mažiausiai 15).",
   "TargetNotParticipating": "<@{{.Target}}> nedalyvauja šiame renginyje."

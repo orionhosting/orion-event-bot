@@ -2,5 +2,13 @@
   "UseName": "naudoti",
   "UseDescription": "Naudoti daiktą iš savo inventoriaus.",
   "UseItemNotFound": "Šitas daiktas neegzistuoja.",
-  "UseError": "❌ {{.Error}}"
+  "UseError": "❌ {{.Error}}",
+  "UseHelmetAlready": "Jau esi užsidėjęs šalmą.",
+  "UseHelmetSuccess": "🛡️ Užsidėjai šalmą! Jis apsaugos nuo kito smūgio.",
+  "UseMagnetWithTargets": "🧲 Magnetas pritraukė {{.Stolen}} snaigių iš šių žaidėjų: {{.Targets}}!",
+  "UseMagnetNoTargets": "🧲 Magnetas pritraukė {{.Stolen}} snaigių iš netoliese esančių slidininkų!",
+  "UseWaxAlready": "Jau padengei slides turbo vašku.",
+  "UseWaxSuccess": "🎿 Padengei slides turbo vašku! Kito `/ride` metu įveiksi dvigubai didesnį atstumą.",
+  "UseAvalancheWithTargets": "🧨 BOOM! Lavina nustūmė {{.Count}} priešais tave buvusius slidininkus ({{.Targets}}) 3 laukeliais atgal!",
+  "UseAvalancheNoTargets": "🧨 BOOM! Lavina nustūmė {{.Count}} priešais tave buvusius slidininkus 3 laukeliais atgal!"
 }

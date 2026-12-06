@@ -1,7 +1,7 @@
 {
   "EventName": "eventas",
   "EventDescription": "Sužinok kaip žiemos šėlsmas veikia.",
-  "EventTitle": "# ⛷️ Žiemos šėlsmas — Orion Hosting",
+  "EventTitle": "# ⛷️ Žiemos šėlsmas - Orion Hosting",
   "EventMenuPrompt": "Pasirinkite, skyrių kurį norite perskaityti.",
   "EventCatOverview": "🏔️ Tikslas ir prizai",
   "EventCatOverviewDesc": "Kaip eventas veikia ir kaip laimėti kreditus",
@@ -9,7 +9,7 @@
   "EventCatCommandsDesc": "Sąrašas ir paaiškinimas kaip veikia komandos.",
   "EventCatItems": "🎒 Daiktai ir parduotuvė",
   "EventCatItemsDesc": "Daiktai kuriuos gali nusipirkti arba rasti sniege.",
-  "EventOverviewContent": "Sveiki atvykę į **Žiemos šėlsmą** – 1 savaitę trunkantį stalo žaidimo renginį, kurį organizuoja **Orion Hosting** (`orionhost.xyz`)!\n🎯 **Tikslas:**\nPasiekite **50-ąjį laukelį** iki savaitės pabaigos ir paaukokite **Snaigių** **Kalnų prieglobsčiui**.\n\n💰 **Apdovanojimai (renginio pabaigoje):**\n• Laimėsite tiek **kreditų, kiek Snaigių paaukojote Kalnų prieglobsčiui**.\n• **Prizinės vietos premijos** pirmiesiems 3 žaidėjams, pasiekusiems 50-ąjį laukelį:\n🥇 1 vieta: **+50 kreditų**\n🥈 2 vieta: **+30 kreditų**\n🥉 3 vieta: **+20 kreditų**",
-  "EventCommandsContent": "• `/ride` — Čiuožkite žalia, raudona arba juoda trasa, kad judėtumėte žaidimo lentoje pirmyn.\n• `/search` — Ieškokite sniege snaigių arba daiktų (kainuoja 1 energijos tašką).\n• `/lodge <amount>` — Paaukokite snaigių Kalnų prieglobsčiui (daugiausia 25 per dieną).\n• `/shop` — Pirkite daiktus už savo snaiges.\n• `/use <item>` — Panaudokite daiktą iš savo inventoriaus.\n• `/target <user> <type>` — Mes­kite sniego gniūžtę (−2 laukeliai) arba apvogkite kitą žaidėją (−15 snaigių).\n• `/user [user]` — Peržiūrėkite savo arba kito žaidėjo statistiką ir inventorių.\n• `/board` — Peržiūrėkite dabartinę žaidimo lentą ir lyderių lentelę.",
-  "EventItemsContent": "• 🛡️ **Pilno veido šalmas (30 ❄️)** — Apsaugo nuo kitos neigiamos spąstų, sniego gniūžtės, lavinos arba vagystės atakos.\n• 🧲 **Snaigių magnetas (35 ❄️)** — Pavagia po 10 snaigių iš iki 2 artimiausių žaidėjų.\n• 🎿 **Turbo slidžių vaškas (40 ❄️)** — Padvigubina kito `/ride` metu įveikiamą atstumą.\n• 🧨 **Lavinos petarda (55 ❄️)** — Nustumia visus dar finišo nepasiekusius žaidėjus, esančius priešais tave, 3 laukeliais atgal."
+  "EventOverviewContent": "Sveiki atvykę į Žiemos šėlsmą – 1 savaitę trunkantį Orion Hosting (`orionhost.xyz`) stalo žaidimo renginį!\n\n🎯 Tikslas:\nPasiekite 50-ąjį laukelį iki savaitės pabaigos ir paaukokite Snaigių Prieglobsčiui.\n\n💰 Apdovanojimai (renginio pabaigoje):\n• Laimėsite tiek kreditų, kiek Snaigių paaukojote Prieglobsčiui.\n• Prizinės vietos premijos pirmiesiems 3 žaidėjams, pasiekusiems 50-ąjį laukelį:\n  🥇 1 vieta: +50 kreditų\n  🥈 2 vieta: +30 kreditų\n  🥉 3 vieta: +20 kreditų",
+  "EventCommandsContent": "• `/ride`: Čiuožkite žalia, raudona arba juoda trasa, kad judėtumėte žaidimo lenta pirmyn.\n• `/search`: Ieškokite sniege Snaigių arba daiktų (kainuoja 1 energijos tašką).\n• `/lodge <amount>`: Paaukokite Snaigių Prieglobsčiui (daugiausia 25 per dieną).\n• `/shop`: Pirkite daiktus už savo Snaiges.\n• `/use <item>`: Panaudokite daiktą iš savo inventoriaus.\n• `/target <user> <type>`: Mes­kite sniego gniūžtę (−2 laukeliai) arba apvogkite kitą žaidėją (−15 Snaigių).\n• `/user [user]`: Peržiūrėkite savo arba kito žaidėjo statistiką ir inventorių.\n• `/board`: Peržiūrėkite dabartinę žaidimo lentą ir lyderių lentelę.",
+  "EventItemsContent": "• 🛡️ Pilno veido šalmas (30 ❄️): Apsaugo nuo kitos neigiamos spąstų, sniego gniūžtės, lavinos arba vagystės atakos.\n• 🧲 Snaigių magnetas (35 ❄️): Pavagia po 10 Snaigių iš iki 2 artimiausių žaidėjų.\n• 🎿 Turbo slidžių vaškas (40 ❄️): Padvigubina kito `/ride` metu įveikiamą atstumą.\n• 🧨 Lavinos petarda (55 ❄️): Nustumia visus dar finišo nepasiekusius žaidėjus, esančius priešais tave, 3 laukeliais atgal."
 }

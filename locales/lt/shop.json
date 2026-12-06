@@ -2,10 +2,18 @@
   "ShopName": "parduotuvė",
   "ShopDescription": "Atidaryti parduotuvę",
   "ShopTitle": "# 🛒 Žiemos parduotuvė",
-  "ShopPrice": "❄️ **{{.Price}}** snaigė(-ės)",
+  "ShopPrice": "❄️ {{.Price}} snaigė(-ės)",
   "ShopBuyItem": "Pirkti",
   "ShopNotEnoughSnowflakes": "Tu neturi pakankamai snaigių, kad galėtum nusipirkti šitą daiktą.",
   "ShopInventoryFull": "Tavo inventorius pilnas (daugiausiai 2 daiktai).",
-  "ShopBuySuccess": "Tu nusipirkai **{{.Item}}**!",
-  "NotYourComponent": "Negalite naudotis kito žaidėjo meniu."
+  "ShopBuySuccess": "Tu nusipirkai {{.Item}}!",
+  "NotYourComponent": "Negalite naudotis kito žaidėjo meniu.",
+  "Item_helmet_Name": "Pilno veido šalmas",
+  "Item_helmet_Desc": "Apsaugo nuo kitos neigiamos kliūties, sniego gniūžtės, lavinos arba vagystės.",
+  "Item_magnet_Name": "Snaigių magnetas",
+  "Item_magnet_Desc": "Pavagia po 10 snaigių iš iki 2 arčiausiai tavo laukelio esančių žaidėjų.",
+  "Item_wax_Name": "Slidžių turbo vaškas",
+  "Item_wax_Desc": "Padvigubina atstumą, kurį įveiksi atlikdamas kitą `/ride` veiksmą.",
+  "Item_avalanche_Name": "Lavinos petarda",
+  "Item_avalanche_Desc": "Visus priešais tave esančius žaidėjus, dar nepasiekusius finišo, nustumia 3 laukeliais atgal."
 }
